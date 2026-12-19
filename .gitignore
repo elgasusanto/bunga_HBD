@@ -1,0 +1,28 @@
+# =====================================================================
+# .gitignore — Proyek Web Hadiah Bunga Evelny
+# =====================================================================
+
+# File PNG mentah di folder root yang tidak dipakai lagi oleh index.html
+# (versi ringan yang dipakai web ada di ./flowers/*.webp dan ./photos/*.webp)
+/*.png
+pngwing.com*.png
+
+# CATATAN PENTING TENTANG DEPLOY:
+# Folder `flowers/` dan `photos/` SENGAJA TIDAK di-ignore di sini supaya
+# semua bunga dan foto tetap ikut ter-upload dan MUNCUL saat di-deploy
+# via GitHub Pages / Vercel / Netlify.
+#
+# Jika kamu ingin menyembunyikan foto pribadi dari Git (tapi ingat: foto
+# tidak akan tampil saat deploy via Git kecuali di-host terpisah), buka
+# tanda pagar di baris bawah ini:
+# photos/
+
+# File sampah sistem operasi & editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+.vscode/
+.idea/
+node_modules/
